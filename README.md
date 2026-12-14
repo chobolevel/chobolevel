@@ -70,11 +70,11 @@ Spring Boot 애플리케이션에 **의존성 하나로 끼워 넣을 수 있는
 기술 학습과 문제 해결 경험을 [Velog](https://velog.io/@rodaka123)에 기록하고 있습니다.
 
 <!-- velog-posts-start -->
+- [MySQL InnoDB의 락과 데드락](https://velog.io/@rodaka123/MySQL-InnoDB%EC%9D%98-%EB%9D%BD%EA%B3%BC-%EB%8D%B0%EB%93%9C%EB%9D%BD)  `2026.12.14`
 - [개발자 관점에서 정리하는 Claude 용어](https://velog.io/@rodaka123/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EA%B4%80%EC%A0%90%EC%97%90%EC%84%9C-%EC%A0%95%EB%A6%AC%ED%95%98%EB%8A%94-Claude-%EC%9A%A9%EC%96%B4)  `2026.12.07`
 - [MySQL InnoDB의 MVCC와 격리수준](https://velog.io/@rodaka123/MySQL-InnoDB%EC%9D%98-MVCC%EC%99%80-%EA%B2%A9%EB%A6%AC%EC%88%98%EC%A4%80)  `2026.12.02`
 - [[인증/인가 시리즈 #3] Refresh Token Rotation과 키 관리(Spring Boot + Kotlin)](https://velog.io/@rodaka123/%EC%9D%B8%EC%A6%9D%EC%9D%B8%EA%B0%80-%EC%8B%9C%EB%A6%AC%EC%A6%88-3-Refresh-Token-Rotation%EA%B3%BC-%ED%82%A4-%EA%B4%80%EB%A6%ACSpring-Boot-Kotlin)  `2026.11.27`
 - [[인증/인가 시리즈 #2] JWT와 Access Token 구현(Spring Boot + Kotlin)](https://velog.io/@rodaka123/%EC%9D%B8%EC%A6%9D%EC%9D%B8%EA%B0%80-%EC%8B%9C%EB%A6%AC%EC%A6%88-2-JWT%EC%99%80-Access-Token-%EA%B5%AC%ED%98%84Spring-Boot-Kotlin)  `2026.10.27`
-- [[인증/인가 시리즈 #1] 인증/인가와 Session 방식 인증(Spring Boot + Kotlin)](https://velog.io/@rodaka123/%EC%9D%B8%EC%A6%9D%EC%9D%B8%EA%B0%80%EC%99%80-Session-%EB%B0%A9%EC%8B%9D-%EC%9D%B8%EC%A6%9DSpring-Boot-Kotlin)  `2026.10.07`
 <!-- velog-posts-end -->
 
 </div>
